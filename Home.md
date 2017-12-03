@@ -10,6 +10,7 @@ Welcome to the coms4156_jumpstart wiki!
 - [Installing ImHere](wiki/Installing-ImHere)
 ### Configure Cloud Services
 - [Setup Google Cloud](wiki/Setup-Google-Cloud)
+- [Enabling the Cloud Datastore API](wiki/Enabling-the-Cloud-Datastore-API)
 - [Setup Travis](wiki/Setup-Travis)
 - [Setup Sonarqube](wiki/Setup-Sonarqube) # skip this for now
 - [Connect Travis and Google Cloud](wiki/Connect-Travis-and-Google-Cloud)
